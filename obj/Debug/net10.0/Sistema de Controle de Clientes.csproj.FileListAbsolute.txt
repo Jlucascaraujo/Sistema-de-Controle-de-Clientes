@@ -1,0 +1,14 @@
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\bin\Debug\net10.0\Sistema de Controle de Clientes.exe
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\bin\Debug\net10.0\Sistema de Controle de Clientes.deps.json
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\bin\Debug\net10.0\Sistema de Controle de Clientes.runtimeconfig.json
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\bin\Debug\net10.0\Sistema de Controle de Clientes.dll
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\bin\Debug\net10.0\Sistema de Controle de Clientes.pdb
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\obj\Debug\net10.0\Sistema de Controle de Clientes.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\obj\Debug\net10.0\Sistema de Controle de Clientes.AssemblyInfoInputs.cache
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\obj\Debug\net10.0\Sistema de Controle de Clientes.AssemblyInfo.cs
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\obj\Debug\net10.0\Sistema de Controle de Clientes.csproj.CoreCompileInputs.cache
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\obj\Debug\net10.0\Sistema de Controle de Clientes.dll
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\obj\Debug\net10.0\refint\Sistema de Controle de Clientes.dll
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\obj\Debug\net10.0\Sistema de Controle de Clientes.pdb
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\obj\Debug\net10.0\Sistema de Controle de Clientes.genruntimeconfig.cache
+D:\OneDrive\Recursos\Senai Programador Fullstack\UC12\Solução Problema 2\Sistema de Controle de Clientes\obj\Debug\net10.0\ref\Sistema de Controle de Clientes.dll
